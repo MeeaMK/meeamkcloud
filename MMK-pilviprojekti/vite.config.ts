@@ -12,6 +12,7 @@ export default defineConfig({
         viikko4: 'viikko4.html',
         viikko5: 'viikko5.html',
         viikko6: 'viikko6.html',
+        harjoitus: 'Harjoitus.html',
       },
     },
   },
