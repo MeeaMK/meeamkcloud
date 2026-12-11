@@ -11,7 +11,7 @@ function Navbar({
   isLoggedIn,
   onLogout
 }: Props) {
-  const links = ["Home", "Breeds", "Favourites"];
+  const links = ["Breeds", "Favourites"];
 
   return (
     <nav className="navbar">

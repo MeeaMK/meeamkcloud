@@ -46,11 +46,6 @@ function Breeds({
     <main className="breed-page">
       <h1>Explore dog breeds</h1>
 
-      <p>
-        Discover different dog breeds and learn about
-        their characteristics.
-      </p>
-
       <input
         className="breed-search"
         type="search"

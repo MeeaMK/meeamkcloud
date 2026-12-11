@@ -4,7 +4,6 @@ import { onAuthStateChanged, type User } from "firebase/auth";
 import { auth, logout } from "../authService";
 
 import Navbar from "./components/Navbar";
-import Home from "./pages/Home";
 import Breeds from "./pages/Breeds";
 import Favourites from "./pages/Favourites";
 import Login from "./pages/Login";
@@ -22,7 +21,7 @@ import "./Harkka.css";
 
 function AppHarjoitus() {
   const [user, setUser] = useState<User | null>(null);
-  const [page, setPage] = useState("Home");
+  const [page, setPage] = useState("Breeds");
   const [favourites, setFavourites] = useState<Favourite[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -88,7 +87,7 @@ function AppHarjoitus() {
 
   async function handleLogout() {
     await logout();
-    setPage("Home");
+    setPage("Breeds");
   }
 
   if (loading) {
@@ -103,8 +102,6 @@ function AppHarjoitus() {
         isLoggedIn={!!user}
         onLogout={handleLogout}
       />
-
-      {page === "Home" && <Home />}
 
       {page === "Breeds" && (
         <Breeds
@@ -147,7 +144,7 @@ function AppHarjoitus() {
       )}
 
       <footer className="footer">
-        <p>DogFinder © 2026 – Discover your favourite breeds.</p>
+        <p>DogFinder © 2026</p>
       </footer>
     </div>
   );
